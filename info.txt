@@ -1,0 +1,17 @@
+[SCENE]
+id=1
+color=C
+ascii_lines=3
+art_color=G
+art_line= [====================]
+art_line= [ SYSTEM READY...   ]
+art_line= [====================]
+speed=1.2
+text=terminal online. choose your next action.
+op_count=2
+op1_color=Y
+op1_text=inspect logs.
+op1_next=2
+op2_color=R
+op2_text=shut down system.
+op2_next=-1
