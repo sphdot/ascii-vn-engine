@@ -18,5 +18,5 @@ a really lightweight terminal visual novel engine (more of a template for a vn) 
 requires GCC (MinGW) on Windows:
 
 ```bash
-gcc main.c -o vn_engine.exe
-vn_engine.exe
+gcc ascii-vn-engine.c -o ascii-vn-engine.exe
+ascii-vn-engine.exe
