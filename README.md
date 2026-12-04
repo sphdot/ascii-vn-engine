@@ -3,7 +3,7 @@
 a really lightweight terminal visual novel engine (more of a template for a vn) written in c for windows
 *by sphdot\**
 
--- im not sure about its usability or anything tbh - ts is one of my first projects
+-- im not sure about its usability or anything tbh - this is one of my first projects
 
 ## features
 
